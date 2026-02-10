@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+torch
+torchvision
+transformers
+accelerate
+matplotlib
+seaborn
+imbalanced-learn
+tqdm

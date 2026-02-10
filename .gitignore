@@ -1,0 +1,18 @@
+# Ignorer les données lourdes (>100Mo)
+data/raw/*.csv
+data/processed/*.pt
+
+# Ignorer les dossiers cache de Python
+__pycache__/
+*.pyc
+
+# Ignorer les environnements virtuels (si vous en avez)
+venv/
+env/
+.env
+
+# Ignorer les dossiers cache systèmes
+.DS_Store
+
+# (Optionnel) Ignorer les modèles s'ils sont > 100Mo
+# saved_models/*.pth
